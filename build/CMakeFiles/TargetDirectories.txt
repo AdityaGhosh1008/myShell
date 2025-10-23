@@ -1,0 +1,7 @@
+/home/aditya/html5Game/myshell/build/CMakeFiles/myshell.dir
+/home/aditya/html5Game/myshell/build/CMakeFiles/edit_cache.dir
+/home/aditya/html5Game/myshell/build/CMakeFiles/rebuild_cache.dir
+/home/aditya/html5Game/myshell/build/CMakeFiles/list_install_components.dir
+/home/aditya/html5Game/myshell/build/CMakeFiles/install.dir
+/home/aditya/html5Game/myshell/build/CMakeFiles/install/local.dir
+/home/aditya/html5Game/myshell/build/CMakeFiles/install/strip.dir
